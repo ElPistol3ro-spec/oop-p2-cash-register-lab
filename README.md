@@ -131,3 +131,5 @@ Before you submit your solution, you need to save your progress with git.
 2. Add Items (add_item): Adds one or more units of an item to the cart, updates the running total and logs the transaction details.
 3. Apply discounts (appy_discount): Deducts the configured percentage discount from the running total and displays the updated total.
 4. Void Transactions: Reverts the most recent transaction by removing  item from items and subtracting their cost from total
+
+<img width="1028" height="467" alt="Screenshot From 2026-12-14 12-41-43" src="https://github.com/user-attachments/assets/d3e9f737-1a66-4336-8e17-56c0529961e5" />
