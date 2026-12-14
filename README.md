@@ -121,3 +121,13 @@ Before you submit your solution, you need to save your progress with git.
 4. When you are ready to submit, click the ***Load Lab: Object Oriented Programming (OOP)- Part 2- Cash Register*** button in Canvas to launch CodeGrade.
   * Click on + Create Submission. Connect your repository for this lab.
   * For additional information on submitting assignments in CodeGrade: [Getting Started in Canvas](https://help.codegrade.com/for-students/getting-started/getting-started-in-canvas).
+
+
+# Cash Register Application
+- A python object-oriented cash register implementation that manages customer purchases, tracks item quantities and transaction history.
+
+## Features & Functionality 
+1. Discount Validation (discount property): Ensures the discount is an integer between 0 and 100.
+2. Add Items (add_item): Adds one or more units of an item to the cart, updates the running total and logs the transaction details.
+3. Apply discounts (appy_discount): Deducts the configured percentage discount from the running total and displays the updated total.
+4. Void Transactions: Reverts the most recent transaction by removing  item from items and subtracting their cost from total
